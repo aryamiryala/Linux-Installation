@@ -1,7 +1,7 @@
-# DSCI 560 - Lab 1: Installation, Setup, and Web Scraping
+# Linux installation, Setup, and Web Scraping
 
 ## Overview
-This repository contains the submission for Laboratory Assignment 1. The objective of this lab was to set up a Linux-based virtual environment (Ubuntu), install Python and necessary libraries, and implement Python scripts for basic interaction, web scraping, and data processing.
+ The objective was to set up a Linux-based virtual environment (Ubuntu), install Python and necessary libraries, and implement Python scripts for basic interaction, web scraping, and data processing.
 
 The project scrapes dynamic financial and news data from CNBC and processes it into structured CSV files.
 
